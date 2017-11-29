@@ -2,7 +2,8 @@
 
 ## ------------- Notizen vom 29.11.2017
 
-### Thomas Blum @tbaddade
+### Thomas Blum 
+@tbaddade
 
 > Unsere Projekte liegen auf github, entwickelt wird lokal und vie console wird dann alles auf den test, stage oder liveserver gespielt. Wir deployen via ydeploy was wieder deployer verwendet. Das build wird lokal erstellt und dann auf den Server gespielt. Die DB Struktur und Teile der Daten wird  synchron gehalten.
 > Damit auch die Server unterschieden werden und vor allem auf dem Liveserver nicht ausversehen was anlegt, was nicht angelegt werden darf, kann man sich diese CSS Dateien laden
@@ -12,7 +13,10 @@ und diesen Part in sein AddOn packen
 https://github.com/yakamara/yakme/blob/master/boot.php#L46-L68
 
 
-### Marco Hanke @MarcoHanke
+***
+
+### Marco Hanke 
+@MarcoHanke
 
 Ich hab das mit den Labels von Elricco modifiziert, der macht das ähnlich wie Thomas. Ich lasse mir immer noch die DB mit im Label ausgeben. 
 
